@@ -1,5 +1,5 @@
 ## Lees de logs van Juul hier:
-
+https://github.com/JuulVrasdonk/ilojo-bar/wiki
 
 ## Logs van Daan:
 
